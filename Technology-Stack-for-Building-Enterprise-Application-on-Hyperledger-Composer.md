@@ -12,8 +12,7 @@
   * Couch DB
 * Understand admin scripts
 * Shell Scripting
-* Docker Composer
-
+* kubernetes / Docker
 
 ## Hyperledger Composer
 * Composer Modelling Langauge (Built on javascript)
